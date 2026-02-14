@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti, Lili 💕 | Feliz San Valentín</title>
+  <meta name="description" content="Una página especial dedicada a Lili en este San Valentín. Te amo con todo mi corazón." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💕</text></svg>">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <!-- Floating Hearts Background -->
+  <div id="hearts-bg" class="hearts-background"></div>
+
+  <!-- Sparkle cursor effect container -->
+  <div id="sparkle-container"></div>
+
+  <!-- ===== INTRO SCREEN ===== -->
+  <section id="intro" class="intro-screen">
+    <div class="intro-content">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="letter">💌</div>
+        </div>
+      </div>
+      <h2 class="intro-text">Tienes una carta especial...</h2>
+      <button id="open-btn" class="open-button">
+        <span>Abrir</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content" class="main-content hidden">
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-art">
+        <div class="heart-pulse heart-1">❤️</div>
+        <div class="heart-pulse heart-2">💗</div>
+        <div class="heart-pulse heart-3">💖</div>
+        <div class="heart-pulse heart-4">❤️</div>
+        <div class="heart-pulse heart-5">💕</div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-subtitle">14 de febrero</p>
+        <h1 class="hero-title">
+          <span class="title-line">Para ti,</span>
+          <span class="title-name">Lili</span>
+        </h1>
+        <div class="hero-heart-divider">
+          <span>═══</span>
+          <span class="divider-heart">♥</span>
+          <span>═══</span>
+        </div>
+        <p class="hero-message">Cada día a tu lado es el mejor día de mi vida</p>
+      </div>
+      <div class="scroll-indicator">
+        <span>Desliza hacia abajo</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section class="section letter-section" id="carta">
+      <div class="section-container">
+        <div class="love-letter">
+          <div class="letter-decoration letter-deco-tl">🌹</div>
+          <div class="letter-decoration letter-deco-tr">🌹</div>
+          <h2 class="letter-heading">Mi amor</h2>
+          <div class="letter-body">
+            <p>Lili, mi vida...</p>
+            <p>Hoy quiero decirte lo que mi corazón siente cada día. Desde que llegaste a mi vida, todo se llenó de color, de alegría y de un amor que nunca imaginé que existiera.</p>
+            <p>Eres mi persona favorita en el mundo entero. Tu sonrisa ilumina mis días más oscuros, tu risa es la melodía más hermosa que he escuchado, y tus ojos... en ellos encuentro mi hogar.</p>
+            <p>Cada momento contigo es un regalo que atesoro con todo mi ser. Me haces querer ser mejor persona, me inspiras, me complementas.</p>
+            <p class="letter-highlight">Te amo más de lo que las palabras pueden expresar. 💕</p>
+            <p>Feliz San Valentín, mi amor. Hoy y siempre.</p>
+            <p class="letter-signature">Con todo mi amor, para siempre tuyo ❤️</p>
+          </div>
+          <div class="letter-decoration letter-deco-bl">🌹</div>
+          <div class="letter-decoration letter-deco-br">🌹</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reasons I Love You Section -->
+    <section class="section reasons-section" id="razones">
+      <div class="section-container">
+        <h2 class="section-title">Razones por las que te amo</h2>
+        <p class="section-subtitle">Y esta lista nunca termina...</p>
+        <div class="reasons-grid">
+          <div class="reason-card" data-delay="0">
+            <div class="reason-icon">✨</div>
+            <h3>Tu sonrisa</h3>
+            <p>Ilumina todo a tu alrededor y me derrite el corazón cada vez.</p>
+          </div>
+          <div class="reason-card" data-delay="100">
+            <div class="reason-icon">🦋</div>
+            <h3>Tu forma de ser</h3>
+            <p>Eres la persona más increíble, dulce y especial que he conocido.</p>
+          </div>
+          <div class="reason-card" data-delay="200">
+            <div class="reason-icon">💫</div>
+            <h3>Tu fuerza</h3>
+            <p>Admiro tu valentía y cómo enfrentas la vida con tanta determinación.</p>
+          </div>
+          <div class="reason-card" data-delay="300">
+            <div class="reason-icon">🌙</div>
+            <h3>Tus abrazos</h3>
+            <p>Son mi lugar seguro, donde todo el mundo desaparece y solo existimos tú y yo.</p>
+          </div>
+          <div class="reason-card" data-delay="400">
+            <div class="reason-icon">🔥</div>
+            <h3>Tu pasión</h3>
+            <p>La intensidad con la que vives y amas me inspira cada día a darlo todo.</p>
+          </div>
+          <div class="reason-card" data-delay="500">
+            <div class="reason-icon">💝</div>
+            <h3>Nuestro amor</h3>
+            <p>Lo que tenemos es único y especial. Gracias por elegirme cada día.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Heart Section -->
+    <section class="section interactive-section" id="corazon">
+      <div class="section-container">
+        <h2 class="section-title">Toca el corazón</h2>
+        <p class="section-subtitle">Y descubre cuánto te amo</p>
+        <div class="interactive-heart-wrapper">
+          <div class="interactive-heart" id="big-heart">
+            <span class="heart-emoji">❤️</span>
+          </div>
+          <div class="love-counter">
+            <span id="love-counter">0</span>
+            <span class="counter-label">veces te amo ∞</span>
+          </div>
+          <div id="heart-messages" class="heart-messages"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section with CSS Art -->
+    <section class="section gallery-section" id="galeria">
+      <div class="section-container">
+        <h2 class="section-title">Nuestro amor en colores</h2>
+        <p class="section-subtitle">Cada color representa lo que siento por ti</p>
+        <div class="gallery-grid">
+          <div class="gallery-card card-rose">
+            <div class="card-art">
+              <div class="rose-art">
+                <div class="rose-petal p1"></div>
+                <div class="rose-petal p2"></div>
+                <div class="rose-petal p3"></div>
+                <div class="rose-petal p4"></div>
+                <div class="rose-center"></div>
+                <div class="rose-stem"></div>
+              </div>
+            </div>
+            <div class="card-text">
+              <h3>Pasión</h3>
+              <p>Rojo como la intensidad de lo que siento</p>
+            </div>
+          </div>
+          <div class="gallery-card card-sunset">
+            <div class="card-art">
+              <div class="sunset-art">
+                <div class="sun"></div>
+                <div class="horizon"></div>
+                <div class="couple-silhouette">
+                  <div class="person person-1"></div>
+                  <div class="person person-2"></div>
+                  <div class="holding-hands"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card-text">
+              <h3>Atardeceres</h3>
+              <p>Cada atardecer es más bello contigo</p>
+            </div>
+          </div>
+          <div class="gallery-card card-stars">
+            <div class="card-art">
+              <div class="stars-art">
+                <div class="star s1">⭐</div>
+                <div class="star s2">✨</div>
+                <div class="star s3">⭐</div>
+                <div class="star s4">✨</div>
+                <div class="star s5">⭐</div>
+                <div class="moon-art">🌙</div>
+                <div class="heart-constellation">💖</div>
+              </div>
+            </div>
+            <div class="card-text">
+              <h3>Infinito</h3>
+              <p>Mi amor por ti es tan infinito como las estrellas</p>
+            </div>
+          </div>
+          <div class="gallery-card card-flowers">
+            <div class="card-art">
+              <div class="flowers-art">
+                <span class="flower f1">🌸</span>
+                <span class="flower f2">🌺</span>
+                <span class="flower f3">🌷</span>
+                <span class="flower f4">🌻</span>
+                <span class="flower f5">🌼</span>
+                <span class="flower f6">💐</span>
+              </div>
+            </div>
+            <div class="card-text">
+              <h3>Primavera</h3>
+              <p>Contigo cada día es como la primavera</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promise Section -->
+    <section class="section promise-section" id="promesa">
+      <div class="section-container">
+        <div class="promise-card">
+          <div class="promise-rings">💍</div>
+          <h2 class="promise-title">Mi promesa para ti</h2>
+          <div class="promise-list">
+            <div class="promise-item">
+              <span class="promise-check">♥</span>
+              <span>Amarte cada día más que el anterior</span>
+            </div>
+            <div class="promise-item">
+              <span class="promise-check">♥</span>
+              <span>Hacerte sonreír siempre que pueda</span>
+            </div>
+            <div class="promise-item">
+              <span class="promise-check">♥</span>
+              <span>Ser tu apoyo incondicional</span>
+            </div>
+            <div class="promise-item">
+              <span class="promise-check">♥</span>
+              <span>Construir nuestros sueños juntos</span>
+            </div>
+            <div class="promise-item">
+              <span class="promise-check">♥</span>
+              <span>Nunca dejar de conquistarte</span>
+            </div>
+            <div class="promise-item">
+              <span class="promise-check">♥</span>
+              <span>Ser tu compañero, tu amigo, tu todo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Section -->
+    <section class="section final-section" id="final">
+      <div class="section-container">
+        <div class="final-content">
+          <div class="final-hearts">
+            <span>💕</span><span>💗</span><span>💖</span><span>💝</span><span>❤️</span>
+          </div>
+          <h2 class="final-title">Te amo, Lili</h2>
+          <p class="final-subtitle">Hoy, mañana y siempre</p>
+          <div class="final-date">
+            <span class="date-heart">❤️</span>
+            <span>14 de Febrero, 2026</span>
+            <span class="date-heart">❤️</span>
+          </div>
+          <div class="infinity-love">
+            <span class="infinity">∞</span>
+          </div>
+          <p class="final-message">Hecho con todo mi amor, solo para ti 💌</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
