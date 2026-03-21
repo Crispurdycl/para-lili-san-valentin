@@ -364,6 +364,37 @@ body {
   font-style: italic;
   max-width: 500px;
   line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.yellow-flower-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 30px;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: #5c2c06;
+  background: linear-gradient(135deg, #ffea00, #ff9d00);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 25px rgba(255, 234, 0, 0.5);
+  font-weight: 600;
+  animation: pulseGlow 2s infinite;
+  margin-bottom: 20px;
+}
+
+.yellow-flower-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 35px rgba(255, 234, 0, 0.8);
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 5px 25px rgba(255, 234, 0, 0.4); }
+  50% { box-shadow: 0 5px 40px rgba(255, 234, 0, 0.7); }
 }
 
 .scroll-indicator {

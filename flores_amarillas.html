@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flores Amarillas para Lili 🌻</title>
+  <meta name="description" content="Unas hermosas flores amarillas virtuales para ti en este 21 de marzo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --yellow-bright: #ffea00;
+      --yellow-glow: rgba(255, 234, 0, 0.6);
+      --yellow-dark: #f0a500;
+      --orange: #ff9d00;
+      --dark-bg: #1a1505;
+      --green-leaf: #388e3c;
+      --font-script: 'Dancing Script', cursive;
+      --font-serif: 'Playfair Display', serif;
+      --font-sans: 'Inter', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at center, #2e240b 0%, var(--dark-bg) 100%);
+      color: #fff;
+      font-family: var(--font-sans);
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Floating Particles Background */
+    #particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      background: var(--yellow-bright);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--yellow-glow), 0 0 20px var(--yellow-glow);
+      opacity: 0;
+      animation: floatUp 5s infinite linear;
+    }
+
+    @keyframes floatUp {
+      0% {
+        opacity: 0;
+        transform: translateY(100vh) scale(0.5);
+      }
+      20% {
+        opacity: 0.8;
+      }
+      80% {
+        opacity: 0.8;
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-20vh) scale(1.2);
+      }
+    }
+
+    .content-container {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 20px;
+      max-width: 800px;
+    }
+
+    .date-badge {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 1.1rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--yellow-bright);
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--yellow-glow);
+      padding-bottom: 5px;
+      animation: fadeIn 2s ease-out;
+    }
+
+    .main-title {
+      font-family: var(--font-script);
+      font-size: 4rem;
+      color: #fff;
+      text-shadow: 0 0 20px var(--yellow-glow), 0 0 40px var(--orange);
+      margin-bottom: 20px;
+      animation: titleReveal 2s ease-out;
+    }
+
+    @media (min-width: 768px) {
+      .main-title {
+        font-size: 5.5rem;
+      }
+    }
+
+    .message {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-style: italic;
+      line-height: 1.8;
+      color: #fffae6;
+      margin-bottom: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      animation: fadeIn 3s ease-out;
+    }
+
+    /* CSS Flower Art */
+    .flower-container {
+      position: relative;
+      width: 250px;
+      height: 250px;
+      margin: 0 auto 50px;
+      animation: float 4s ease-in-out infinite, glow 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    @keyframes glow {
+      0%, 100% { filter: drop-shadow(0 0 30px rgba(255, 234, 0, 0.4)); }
+      50% { filter: drop-shadow(0 0 60px rgba(255, 234, 0, 0.8)); }
+    }
+
+    .sunflower {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 100%;
+    }
+
+    .center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 80px;
+      height: 80px;
+      background: radial-gradient(circle, #5c2c06, #2d1300);
+      border-radius: 50%;
+      z-index: 5;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* create seeds texture */
+    .center::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(#8a4f10 15%, transparent 16%), radial-gradient(#8a4f10 15%, transparent 16%);
+      background-size: 8px 8px;
+      background-position: 0 0, 4px 4px;
+      opacity: 0.6;
+    }
+
+    .petal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 30px;
+      height: 110px;
+      background: linear-gradient(180deg, var(--yellow-bright), var(--orange));
+      border-radius: 50% 50% 10% 10% / 100% 100% 10% 10%;
+      transform-origin: 50% 0;
+      z-index: 1;
+      box-shadow: 0 0 10px rgba(255, 157, 0, 0.5);
+    }
+
+    /* Generating petals with JS for accuracy, but adding fallback CSS ones */
+    .petal:nth-child(1) { transform: translate(-50%, 0) rotate(0deg); }
+    .petal:nth-child(2) { transform: translate(-50%, 0) rotate(30deg); }
+    .petal:nth-child(3) { transform: translate(-50%, 0) rotate(60deg); }
+    .petal:nth-child(4) { transform: translate(-50%, 0) rotate(90deg); }
+    .petal:nth-child(5) { transform: translate(-50%, 0) rotate(120deg); }
+    .petal:nth-child(6) { transform: translate(-50%, 0) rotate(150deg); }
+    .petal:nth-child(7) { transform: translate(-50%, 0) rotate(180deg); }
+    .petal:nth-child(8) { transform: translate(-50%, 0) rotate(210deg); }
+    .petal:nth-child(9) { transform: translate(-50%, 0) rotate(240deg); }
+    .petal:nth-child(10) { transform: translate(-50%, 0) rotate(270deg); }
+    .petal:nth-child(11) { transform: translate(-50%, 0) rotate(300deg); }
+    .petal:nth-child(12) { transform: translate(-50%, 0) rotate(330deg); }
+
+    .petal-layer-2 {
+      width: 26px;
+      height: 100px;
+      background: linear-gradient(180deg, #ffe100, #ff8800);
+      z-index: 2;
+    }
+    
+    .petal-layer-2:nth-child(13) { transform: translate(-50%, 0) rotate(15deg); }
+    .petal-layer-2:nth-child(14) { transform: translate(-50%, 0) rotate(45deg); }
+    .petal-layer-2:nth-child(15) { transform: translate(-50%, 0) rotate(75deg); }
+    .petal-layer-2:nth-child(16) { transform: translate(-50%, 0) rotate(105deg); }
+    .petal-layer-2:nth-child(17) { transform: translate(-50%, 0) rotate(135deg); }
+    .petal-layer-2:nth-child(18) { transform: translate(-50%, 0) rotate(165deg); }
+    .petal-layer-2:nth-child(19) { transform: translate(-50%, 0) rotate(195deg); }
+    .petal-layer-2:nth-child(20) { transform: translate(-50%, 0) rotate(225deg); }
+    .petal-layer-2:nth-child(21) { transform: translate(-50%, 0) rotate(255deg); }
+    .petal-layer-2:nth-child(22) { transform: translate(-50%, 0) rotate(285deg); }
+    .petal-layer-2:nth-child(23) { transform: translate(-50%, 0) rotate(315deg); }
+    .petal-layer-2:nth-child(24) { transform: translate(-50%, 0) rotate(345deg); }
+
+    .stem {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, 0);
+      width: 10px;
+      height: 200px;
+      background: linear-gradient(90deg, #1b5e20, #388e3c, #1b5e20);
+      z-index: 0;
+      border-radius: 5px;
+    }
+
+    .leaf {
+      position: absolute;
+      width: 60px;
+      height: 30px;
+      background: linear-gradient(45deg, #1b5e20, #388e3c);
+      border-radius: 0 50% 0 50%;
+      z-index: 0;
+    }
+
+    .leaf-1 {
+      top: 100px;
+      left: 20px;
+      transform: rotate(-30deg);
+    }
+
+    .leaf-2 {
+      top: 140px;
+      left: -35px;
+      transform: rotate(150deg);
+    }
+
+    .back-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 35px;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      color: var(--dark-bg);
+      background: linear-gradient(135deg, var(--yellow-bright), var(--orange));
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 25px rgba(255, 234, 0, 0.4);
+      font-weight: 600;
+      animation: fadeIn 4s ease-out;
+    }
+
+    .back-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 35px rgba(255, 234, 0, 0.6);
+    }
+
+    .back-button svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    @keyframes titleReveal {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* Small decorative floating flowers */
+    .mini-flower {
+      position: absolute;
+      font-size: 2rem;
+      user-select: none;
+      pointer-events: none;
+      animation: miniFloat 6s ease-in-out infinite alternate;
+    }
+
+    @keyframes miniFloat {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(-30px) rotate(20deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="particles"></div>
+
+  <div class="mini-flower" style="top: 15%; left: 10%; animation-delay: 0s;">🌻</div>
+  <div class="mini-flower" style="top: 25%; right: 15%; animation-delay: 1.5s; font-size: 1.5rem;">✨</div>
+  <div class="mini-flower" style="top: 60%; left: 15%; animation-delay: 2s; font-size: 1.2rem;">🌼</div>
+  <div class="mini-flower" style="top: 75%; right: 10%; animation-delay: 3s; font-size: 2.5rem;">🌻</div>
+  <div class="mini-flower" style="top: 40%; left: 85%; animation-delay: 0.5s;">✨</div>
+
+  <div class="content-container">
+    <div class="date-badge">21 de Marzo</div>
+    <h1 class="main-title">Flores Amarillas para ti</h1>
+    
+    <div class="flower-container">
+      <div class="sunflower">
+        <!-- Stem and Leaves -->
+        <div class="stem">
+          <div class="leaf leaf-1"></div>
+          <div class="leaf leaf-2"></div>
+        </div>
+        
+        <!-- Layer 1 Petals -->
+        <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+        
+        <!-- Layer 2 Petals -->
+        <div class="petal petal-layer-2"></div><div class="petal petal-layer-2"></div>
+        <div class="petal petal-layer-2"></div><div class="petal petal-layer-2"></div>
+        <div class="petal petal-layer-2"></div><div class="petal petal-layer-2"></div>
+        <div class="petal petal-layer-2"></div><div class="petal petal-layer-2"></div>
+        <div class="petal petal-layer-2"></div><div class="petal petal-layer-2"></div>
+        <div class="petal petal-layer-2"></div><div class="petal petal-layer-2"></div>
+
+        <!-- Center -->
+        <div class="center"></div>
+      </div>
+    </div>
+
+    <p class="message">
+      Aunque no pueda llevártelas en persona ahora mismo, quería que tuvieras tus flores amarillas hoy. 
+      Representan la alegría que traes a mi vida, el brillo de tu sonrisa y mi promesa de amarte 
+      en todas las estaciones. Eres mi sol. 💛
+    </p>
+
+    <a href="index.html" class="back-button">
+      <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+      </svg>
+      Volver a nuestra carta
+    </a>
+  </div>
+
+  <script>
+    // Create floating particles
+    const particlesContainer = document.getElementById('particles');
+    const particleCount = 40;
+
+    for (let i = 0; i < particleCount; i++) {
+      const particle = document.createElement('div');
+      particle.classList.add('particle');
+      
+      // Random properties
+      const size = Math.random() * 8 + 3;
+      const left = Math.random() * 100;
+      const delay = Math.random() * 5;
+      const duration = Math.random() * 4 + 4;
+      
+      particle.style.width = `${size}px`;
+      particle.style.height = `${size}px`;
+      particle.style.left = `${left}%`;
+      particle.style.animationDelay = `${delay}s`;
+      particle.style.animationDuration = `${duration}s`;
+      
+      particlesContainer.appendChild(particle);
+    }
+  </script>
+</body>
+</html>
